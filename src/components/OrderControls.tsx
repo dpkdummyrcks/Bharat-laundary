@@ -33,7 +33,7 @@ export function OrderControls({
         disabled={pending}
         onValueChange={(v) => startTransition(() => setOrderStatus(orderId, v))}
       >
-        <SelectTrigger className="w-[190px]">
+        <SelectTrigger className="w-full sm:w-[190px]">
           <SelectValue />
         </SelectTrigger>
         <SelectContent>
@@ -50,7 +50,7 @@ export function OrderControls({
         disabled={pending}
         onValueChange={(v) => startTransition(() => assignRider(orderId, Number(v)))}
       >
-        <SelectTrigger className="w-[210px]">
+        <SelectTrigger className="w-full sm:w-[210px]">
           <SelectValue placeholder="Assign rider" />
         </SelectTrigger>
         <SelectContent>

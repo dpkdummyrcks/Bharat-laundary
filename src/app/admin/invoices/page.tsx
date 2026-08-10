@@ -89,7 +89,8 @@ export default async function InvoicesPage({
           </div>
         </div>
 
-        <table className="w-full text-sm">
+        <div className="overflow-x-auto">
+        <table className="w-full min-w-[480px] text-sm">
           <thead>
             <tr className="border-y border-border text-left text-xs uppercase tracking-wide text-muted-foreground">
               <th className="py-2">Item</th>
@@ -113,6 +114,7 @@ export default async function InvoicesPage({
             ))}
           </tbody>
         </table>
+        </div>
 
         <div className="ml-auto mt-5 w-full max-w-xs space-y-2 text-sm">
           <div className="flex justify-between">

@@ -84,9 +84,23 @@ export function SiteHeader() {
               </a>
             ))}
             <a
+              href="tel:+919990649990"
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 text-sm font-semibold text-foreground"
+            >
+              <Phone className="h-4 w-4 text-primary" /> +91 99906 49990
+            </a>
+            <Link
+              href="/admin"
+              onClick={() => setOpen(false)}
+              className="mt-2 rounded-full border border-primary/30 px-5 py-2.5 text-center text-sm font-semibold text-primary"
+            >
+              Admin login
+            </Link>
+            <a
               href="#book"
               onClick={() => setOpen(false)}
-              className="mt-2 rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground"
+              className="rounded-full bg-primary px-5 py-2.5 text-center text-sm font-semibold text-primary-foreground"
             >
               Schedule pickup
             </a>

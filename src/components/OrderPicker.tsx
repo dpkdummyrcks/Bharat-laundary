@@ -24,7 +24,7 @@ export function OrderPicker({
       value={String(selectedId)}
       onValueChange={(v) => router.push(`${basePath}?order=${v}`)}
     >
-      <SelectTrigger className="w-[240px]">
+      <SelectTrigger className="w-full sm:w-[240px]">
         <SelectValue />
       </SelectTrigger>
       <SelectContent>

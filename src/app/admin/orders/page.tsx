@@ -51,7 +51,7 @@ export default async function OrdersPage({
         <select
           name="status"
           defaultValue={status}
-          className="rounded-xl border border-input bg-card px-3 py-2.5 text-sm"
+          className="flex-1 rounded-xl border border-input bg-card px-3 py-2.5 text-sm sm:flex-none"
         >
           <option>All</option>
           {ORDER_STATUSES.map((s) => (
