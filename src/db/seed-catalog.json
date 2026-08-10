@@ -1,0 +1,746 @@
+[
+  {
+    "name": "Antiseptic Wash",
+    "code": "AD",
+    "unit": "per kg",
+    "price": 5
+  },
+  {
+    "name": "Fabric Softener",
+    "code": "AD",
+    "unit": "per kg",
+    "price": 5
+  },
+  {
+    "name": "Anarkali Suit Heavy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 450
+  },
+  {
+    "name": "APPRON",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Approon",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Bag",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Bathrobe",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Bed Cover (Single)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "BED-COVER(DOUBLE)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 120
+  },
+  {
+    "name": "Bedsheet (Double)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 120
+  },
+  {
+    "name": "Bedsheet (Single)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 70
+  },
+  {
+    "name": "Blanket",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Blanket (Double)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 450
+  },
+  {
+    "name": "Blanket(SINGLE)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 300
+  },
+  {
+    "name": "blezer",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Blouse",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Blouse Fancy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Cap",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 60
+  },
+  {
+    "name": "Carpet",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 20
+  },
+  {
+    "name": "Coat / Blazer",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Coat / Blazer Heavy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 350
+  },
+  {
+    "name": "Comforter (Single)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 300
+  },
+  {
+    "name": "COMFORTER(DOUBLE)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 450
+  },
+  {
+    "name": "CURTAIN DOOR",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "CURTAIN WINDOW",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Dari",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 300
+  },
+  {
+    "name": "Dhoti",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "Dress Long",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 300
+  },
+  {
+    "name": "Dress Small",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Dry Clean",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "Dupatta",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 120
+  },
+  {
+    "name": "Dupatta Fancy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "FROCK",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Gown",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "HALF PAINT",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Hand towel",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 60
+  },
+  {
+    "name": "Heavy Trouser",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Hoodie",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Hoodie (2Pcs) Set",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "inner",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Jacket",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Jacket Long",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 350
+  },
+  {
+    "name": "JEANS",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "JEANS JACKET",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Kantha",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Kurta Fancy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Kurta Heavy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 350
+  },
+  {
+    "name": "Kurta Plain",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "KURTI",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Kurti (3Pcs) Set",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 210
+  },
+  {
+    "name": "Leather Jacket",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 600
+  },
+  {
+    "name": "Lehenga",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 600
+  },
+  {
+    "name": "Lehenga Bridal",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 1200
+  },
+  {
+    "name": "Mat Small",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Muffler",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Neck Tie",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 50
+  },
+  {
+    "name": "Neheru Jacket",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Nehru Jacket",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Over Coat",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Paijama",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Pajama",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Pant",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "pant Kids",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "Pickup & Delivery Charges",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Pillow",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "PILLOW COVER",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 30
+  },
+  {
+    "name": "Quilt (Double)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 450
+  },
+  {
+    "name": "Quilt (Single)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 300
+  },
+  {
+    "name": "Rexine Jacket",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 450
+  },
+  {
+    "name": "Salwar",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Salwar Suit (2Pcs) Set",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Salwar Suit (3pcs) Set",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 210
+  },
+  {
+    "name": "Saree",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 380
+  },
+  {
+    "name": "Saree Fancy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 380
+  },
+  {
+    "name": "Saree Heavy",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 400
+  },
+  {
+    "name": "Saree Patta",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Saree Plain",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 260
+  },
+  {
+    "name": "SAREE(SILK)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "SAWL",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Saya",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 75
+  },
+  {
+    "name": "School Bag",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "SHAWL",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Sherwani",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 750
+  },
+  {
+    "name": "Shirt",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Shirt kids",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "SHIRT/TSHIRT",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Shoes",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "Short",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "Skirt",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Skirt Long",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 250
+  },
+  {
+    "name": "socks",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "SOFA COVER",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "STARCH",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Stole",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 120
+  },
+  {
+    "name": "Student Blazer",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Suit",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "SWEAT SHIRT",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Sweater",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "T Shirt",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "T-Shirt",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "T.Shirt",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Teady Large",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 750
+  },
+  {
+    "name": "Teady Small",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 200
+  },
+  {
+    "name": "Thermal Wear (2PC)",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 160
+  },
+  {
+    "name": "Top",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 150
+  },
+  {
+    "name": "Towel",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "Trouser",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "WAIST COAT",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "wash and fold",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "WHITE SHIRT",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "Woolen Pant",
+    "code": "DC",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "BlouSE[PL]",
+    "code": "PL",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Premium Laundry",
+    "code": "PL",
+    "unit": "per kg",
+    "price": 149
+  },
+  {
+    "name": "Saree{PL}",
+    "code": "PL",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "sweater",
+    "code": "PL",
+    "unit": "per piece",
+    "price": 80
+  },
+  {
+    "name": "Re-Wash",
+    "code": "RW",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Seam Iron",
+    "code": "SI",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Steam Iron",
+    "code": "SI",
+    "unit": "per piece",
+    "price": 10
+  },
+  {
+    "name": "Steam Iron(SAREE)",
+    "code": "SI",
+    "unit": "per piece",
+    "price": 50
+  },
+  {
+    "name": "Saree Polish",
+    "code": "SP",
+    "unit": "per piece",
+    "price": 100
+  },
+  {
+    "name": "STARCH&IRON",
+    "code": "ST",
+    "unit": "per piece",
+    "price": 0
+  },
+  {
+    "name": "Stratch & Iron",
+    "code": "ST",
+    "unit": "per piece",
+    "price": 50
+  },
+  {
+    "name": "Wash & Fold",
+    "code": "WF",
+    "unit": "per kg",
+    "price": 59
+  },
+  {
+    "name": "Wash & Iron",
+    "code": "WI",
+    "unit": "per kg",
+    "price": 89
+  }
+]
